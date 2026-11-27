@@ -425,10 +425,15 @@
 
         // Iキー長押し中。ボール移動がスクロールになる。
         // エンコーダ回転は2026-08-14にDefault層へ昇格したので、この層の個別指定は撤去。
+        // 2026-11-27(R24・中山指示): J=F1 / L=F12 を置いた(この層の右手は全部空きだった)。
+        //   用途: 家の Lenovo ThinkCentre M715q の起動直後の画面(F1=設定画面・F12=起動元の一覧)。
+        //   右手だけで完結させる(左手は電池が使えない故障中・BIOS では右手を USB でつなぐだけ)。
+        //   押し方: I(中指)を握ったまま J(人差し指)=F1 / L(薬指)=F12。
+        //   Mac では F1/F12 の既定の動作(明るさ・音量等)は出ない=Fキーとして届く(Mac の設定次第)。
         SCROLL {
             bindings = <
 &trans  &trans  &trans  &trans  &trans                      &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &kp F1  &trans  &kp F12  &trans
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &trans
             >;
